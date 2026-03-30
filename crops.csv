@@ -1,0 +1,11 @@
+Crop,Soil,Water,CostPerAcre,YieldPerAcre,BasePrice,Demand,Supply
+Wheat,Loamy,Medium,12000,2000,20,80,70
+Rice,Alluvial,High,15000,2500,18,90,85
+Cotton,Black,High,18000,1500,45,70,60
+Soybean,Black,Medium,10000,1700,30,85,65
+Maize,Alluvial,Medium,9000,2200,15,75,70
+Bajra,Sandy,Low,7000,1400,12,60,55
+Groundnut,Red,Medium,11000,1600,40,80,75
+Sugarcane,Alluvial,High,20000,3000,25,65,60
+Pulses,Loamy,Low,8000,1300,55,85,70
+Sunflower,Black,Medium,9500,1500,35,78,72
